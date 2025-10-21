@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Cache and temporary files
+cache/
+*.cache
+*.tmp
+*.temp
+
+# Data directories (keep structure but ignore content)
+data/00_raw/*
+data/01_organized/*
+data/02_analyzed/*
+data/reports/*
+
+# Keep empty directories
+!data/00_raw/.gitkeep
+!data/01_organized/.gitkeep
+!data/02_analyzed/.gitkeep
+!data/02_analyzed/1_Agentic_Paradigm/.gitkeep
+!data/02_analyzed/2_Architectures/.gitkeep
+!data/02_analyzed/3_Evaluation_and_Optimization/.gitkeep
+!data/02_analyzed/4_Challenges_and_Future_Work/.gitkeep
+!data/02_analyzed/Uncategorized/.gitkeep
+!data/reports/.gitkeep
+!cache/.gitkeep
+!logs/.gitkeep
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
